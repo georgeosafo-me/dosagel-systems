@@ -5,13 +5,13 @@ export type ProductCategory =
   | 'Productivity & Mobile'
   | 'Retail & Commerce'
   | 'STEM Publishing & Media'
-  | 'AI Innovations';
+  | 'AI & Automation';
 
 export type ProductStatus =
   | 'Production'
-  | 'Live Platform'
+  | 'Live Cloud'
   | 'Native Android'
-  | 'Enterprise Ready';
+  | 'Enterprise Suite';
 
 export interface ProductFeature {
   title: string;
@@ -30,9 +30,8 @@ export interface ProductItem {
   category: Exclude<ProductCategory, 'All'>;
   platforms: string[];
   status: ProductStatus;
-  accentColor: string;
-  gradientClass: string;
-  badgeText: string;
+  monogram: string;
+  monogramTone: string;
   iconUrl?: string;
   screenshots?: ProductScreenshot[];
   summary: string;
@@ -42,32 +41,41 @@ export interface ProductItem {
   metrics: string[];
   liveUrl?: string;
   privacyUrl?: string;
+  featuredOnHome?: boolean;
 }
 
 export interface ServiceItem {
   id: string;
+  code: string;
   title: string;
   subtitle: string;
-  iconName: 'smartphone' | 'sparkles' | 'building' | 'shoppingBag' | 'bookOpen';
-  accentClass: string;
   description: string;
   deliverables: string[];
   idealFor: string;
 }
 
+export interface TrainingModule {
+  title: string;
+  summary: string;
+}
+
 export interface TrainingTrack {
   id: string;
+  code: string;
   title: string;
+  subtitle: string;
   audience: string;
-  duration: string;
+  format: string;
+  overview: string;
+  modules: TrainingModule[];
   outcomes: string[];
 }
 
 export interface InquiryPreset {
   inquiryType:
     | 'Deploy Existing Product'
-    | 'Custom Software Development'
-    | 'AI Innovation & Training'
-    | 'STEM Publishing & Animation';
+    | 'Custom Software Engineering'
+    | 'Dosagel Training & Enablement'
+    | 'STEM Publishing & Media';
   targetName: string;
 }

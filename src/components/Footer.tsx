@@ -1,31 +1,76 @@
 import React from 'react';
-import { COMPANY_INFO, PRODUCTS, SERVICES } from '../data/catalog';
+import { COMPANY_INFO, PRODUCTS } from '../data/catalog';
+import { navigate } from '../router';
 
-export const Footer: React.FC = () => {
+interface FooterProps {
+  isDark: boolean;
+}
+
+export const Footer: React.FC<FooterProps> = ({ isDark }) => {
+  const go = (e: React.MouseEvent<HTMLAnchorElement>, path: string) => {
+    e.preventDefault();
+    navigate(path);
+  };
+
   return (
-    <footer className="border-t border-slate-200/80 dark:border-white/10 bg-white dark:bg-obsidian-950 py-12">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 gap-8 md:grid-cols-4 pb-10 border-b border-slate-200/80 dark:border-white/10">
-          <div className="md:col-span-1 space-y-3">
-            <div className="flex items-center gap-2.5">
-              <img src="/favicon.svg" alt="Dosagel Systems" className="h-7 w-7" />
-              <span className="text-base font-extrabold text-slate-900 dark:text-white">
-                Dosagel Systems
-              </span>
-            </div>
-            <p className="text-xs leading-relaxed text-slate-500 dark:text-slate-400">
-              {COMPANY_INFO.tagline}. {COMPANY_INFO.location}.
+    <footer className="border-t border-dosagel-line dark:border-dosagel-darkLine bg-white dark:bg-dosagel-darkSurface">
+      <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+        <div className="grid grid-cols-1 gap-10 md:grid-cols-12 pb-10 border-b border-dosagel-line dark:border-dosagel-darkLine">
+          <div className="md:col-span-4 space-y-4">
+            <a href="/" onClick={(e) => go(e, '/')} className="inline-block">
+              <img
+                src={isDark ? '/assets/brand/dosagel-logo-dark.png' : '/assets/brand/dosagel-logo.png'}
+                alt="Dosagel Systems"
+                className="h-9 w-auto object-contain"
+              />
+            </a>
+            <p className="text-sm leading-relaxed text-dosagel-muted dark:text-slate-400 max-w-sm">
+              Offline-first software engineering, institutional platforms, STEM publishing, and
+              practitioner-led training in agentic coding, UI/UX craft, and visual AI.
+            </p>
+            <p className="text-xs font-mono text-dosagel-muted dark:text-slate-400">
+              {COMPANY_INFO.location}
             </p>
           </div>
 
-          <div>
-            <h4 className="text-xs font-bold uppercase tracking-wider text-slate-900 dark:text-white mb-3">
-              Flagship Products
-            </h4>
-            <ul className="space-y-2 text-xs text-slate-600 dark:text-slate-400">
+          <div className="md:col-span-3">
+            <h3 className="text-xs font-mono font-semibold uppercase tracking-wider text-dosagel-ink dark:text-white mb-3.5">
+              Site Directory
+            </h3>
+            <ul className="space-y-2.5 text-sm text-dosagel-muted dark:text-slate-400">
+              {[
+                { label: 'Overview', path: '/' },
+                { label: 'Products & Platforms', path: '/products' },
+                { label: 'Engineering Services', path: '/services' },
+                { label: 'Dosagel Trainings', path: '/training' },
+                { label: 'About & Standards', path: '/about' },
+                { label: 'Contact & Inquiries', path: '/contact' },
+              ].map((link) => (
+                <li key={link.path}>
+                  <a
+                    href={link.path}
+                    onClick={(e) => go(e, link.path)}
+                    className="hover:text-dosagel-pine dark:hover:text-dosagel-gold transition-colors"
+                  >
+                    {link.label}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <div className="md:col-span-3">
+            <h3 className="text-xs font-mono font-semibold uppercase tracking-wider text-dosagel-ink dark:text-white mb-3.5">
+              Selected Platforms
+            </h3>
+            <ul className="space-y-2.5 text-sm text-dosagel-muted dark:text-slate-400">
               {PRODUCTS.slice(0, 6).map((p) => (
                 <li key={p.id}>
-                  <a href="#products" className="hover:text-sky-600 dark:hover:text-cyan-400 transition">
+                  <a
+                    href={`/products/${p.id}`}
+                    onClick={(e) => go(e, `/products/${p.id}`)}
+                    className="hover:text-dosagel-pine dark:hover:text-dosagel-gold transition-colors"
+                  >
                     {p.name}
                   </a>
                 </li>
@@ -33,30 +78,15 @@ export const Footer: React.FC = () => {
             </ul>
           </div>
 
-          <div>
-            <h4 className="text-xs font-bold uppercase tracking-wider text-slate-900 dark:text-white mb-3">
-              Services
-            </h4>
-            <ul className="space-y-2 text-xs text-slate-600 dark:text-slate-400">
-              {SERVICES.map((s) => (
-                <li key={s.id}>
-                  <a href="#services" className="hover:text-sky-600 dark:hover:text-cyan-400 transition">
-                    {s.title}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </div>
-
-          <div>
-            <h4 className="text-xs font-bold uppercase tracking-wider text-slate-900 dark:text-white mb-3">
-              Connect &amp; Legal
-            </h4>
-            <ul className="space-y-2 text-xs text-slate-600 dark:text-slate-400">
+          <div className="md:col-span-2">
+            <h3 className="text-xs font-mono font-semibold uppercase tracking-wider text-dosagel-ink dark:text-white mb-3.5">
+              Direct Contact
+            </h3>
+            <ul className="space-y-2.5 text-sm text-dosagel-muted dark:text-slate-400">
               <li>
                 <a
                   href={`mailto:${COMPANY_INFO.email}`}
-                  className="hover:text-sky-600 dark:hover:text-cyan-400 transition"
+                  className="hover:text-dosagel-pine dark:hover:text-dosagel-gold transition-colors break-all"
                 >
                   {COMPANY_INFO.email}
                 </a>
@@ -64,7 +94,7 @@ export const Footer: React.FC = () => {
               <li>
                 <a
                   href={`tel:${COMPANY_INFO.phone}`}
-                  className="hover:text-sky-600 dark:hover:text-cyan-400 transition"
+                  className="hover:text-dosagel-pine dark:hover:text-dosagel-gold transition-colors"
                 >
                   {COMPANY_INFO.phoneDisplay}
                 </a>
@@ -74,19 +104,9 @@ export const Footer: React.FC = () => {
                   href={`https://wa.me/${COMPANY_INFO.whatsappNumber}`}
                   target="_blank"
                   rel="noreferrer"
-                  className="hover:text-sky-600 dark:hover:text-cyan-400 transition"
+                  className="hover:text-dosagel-pine dark:hover:text-dosagel-gold transition-colors"
                 >
-                  WhatsApp Chat
-                </a>
-              </li>
-              <li>
-                <a
-                  href={COMPANY_INFO.githubUrl}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="hover:text-sky-600 dark:hover:text-cyan-400 transition"
-                >
-                  GitHub Portfolio
+                  WhatsApp Direct
                 </a>
               </li>
               <li>
@@ -94,18 +114,28 @@ export const Footer: React.FC = () => {
                   href={COMPANY_INFO.privacyHubUrl}
                   target="_blank"
                   rel="noreferrer"
-                  className="hover:text-sky-600 dark:hover:text-cyan-400 transition"
+                  className="hover:text-dosagel-pine dark:hover:text-dosagel-gold transition-colors"
                 >
-                  Privacy &amp; Legal Directory
+                  Legal &amp; Privacy Hub
+                </a>
+              </li>
+              <li>
+                <a
+                  href={COMPANY_INFO.githubUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="hover:text-dosagel-pine dark:hover:text-dosagel-gold transition-colors"
+                >
+                  GitHub
                 </a>
               </li>
             </ul>
           </div>
         </div>
 
-        <div className="pt-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500 dark:text-slate-400">
-          <p>&copy; 2026 Dosagel Systems &bull; {COMPANY_INFO.legalOwner}. All rights reserved.</p>
-          <p>Engineered with React 19, TypeScript &amp; Tailwind CSS.</p>
+        <div className="pt-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-dosagel-muted dark:text-slate-400">
+          <p>&copy; 2026 {COMPANY_INFO.legalOwner}. All rights reserved.</p>
+          <p className="font-mono">Offline-First &bull; Local-Privacy &bull; Built in Ghana</p>
         </div>
       </div>
     </footer>

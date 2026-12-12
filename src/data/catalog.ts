@@ -2,15 +2,15 @@ import type { ProductCategory, ProductItem, ServiceItem, TrainingTrack } from '.
 
 export const COMPANY_INFO = {
   brandName: 'Dosagel Systems',
-  legalOwner: 'George Osafo (Dosagel)',
-  tagline: 'Intelligent Software, Applied AI & Institutional Ecosystems',
+  legalOwner: 'George Osafo (Dosagel Systems)',
+  tagline: 'Software Engineering, Applied AI & Technical Enablement',
   email: 'dosagel.sys@gmail.com',
   phone: '+233204749113',
   phoneDisplay: '+233 20 474 9113',
   whatsappNumber: '233204749113',
   githubUrl: 'https://github.com/georgeosafo-me',
   privacyHubUrl: 'https://georgeosafo-me.github.io/privacy-policy/',
-  location: 'Nsawam & Accra, Ghana — Serving Global Teams',
+  location: 'Nsawam & Accra, Ghana',
 };
 
 export const PRODUCT_CATEGORIES: ProductCategory[] = [
@@ -20,608 +20,716 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
   'Productivity & Mobile',
   'Retail & Commerce',
   'STEM Publishing & Media',
-  'AI Innovations',
+  'AI & Automation',
 ];
 
 export const PRODUCTS: ProductItem[] = [
   {
-    id: 'dosagel-edu',
-    name: 'DosagelEdu',
-    tagline: 'AI-Powered Dual-Mode Institutional Management System (K-12 & Higher Ed)',
-    category: 'EdTech & Schools',
-    platforms: ['Web Cloud', 'Android', 'Admin Portal'],
-    status: 'Production',
-    accentColor: '#3B82F6',
-    gradientClass: 'from-blue-500/20 via-indigo-500/10 to-cyan-500/20',
-    badgeText: 'DE',
-    iconUrl: '/assets/products/dosageledu-icon.png',
+    id: 'el-dosage-church',
+    name: 'El-Dosage Church Suite',
+    tagline: 'Multi-Tenant Ministry Operating System for Administration, Care & Live Media',
+    category: 'Ministry & Community',
+    platforms: ['Web Cloud', 'Android', 'Media Console'],
+    status: 'Enterprise Suite',
+    monogram: 'ED',
+    monogramTone: 'bg-[#172A46] text-[#E6B85C]',
+    iconUrl: '/assets/products/eldosage-church-icon.png',
+    screenshots: [
+      {
+        src: '/assets/products/eldosage-church-hero.webp',
+        caption: 'El-Dosage Multi-Tenant Cloud Portal & Mobile Companion',
+      },
+      {
+        src: '/assets/products/eldosage-church-dashboard.webp',
+        caption: 'Congregational Pulse, Pastoral Intelligence & Calendar Workspace',
+      },
+    ],
     summary:
-      'A unified school operating system replacing fragmented SIS, LMS, finance, and communication tools across both K-12 and Higher Education institutions from a single adaptive codebase.',
+      'A production multi-tenant platform uniting member registries, Dual-Layer Family Engines, QR attendance & absentee follow-up, non-profit double-entry accounting, and sanctuary projection.',
     problemSolved:
-      'Schools often juggle disconnected spreadsheets, billing tools, and parent portals. DosagelEdu unifies admissions, academics, finance, and gamified student portals while adapting UI terminology dynamically between K-12 and College/University workflows.',
+      'Congregations typically split operations across disconnected spreadsheets, accounting ledgers, and projection PCs. El-Dosage unifies pastoral care, secretariat records, inter-church transfers, and media booth projection with offline-first sync.',
     keyFeatures: [
       {
-        title: 'Dual-Product Adaptive Architecture',
+        title: 'Dual-Layer Family & Member Registry',
         detail:
-          'Dynamically tailors grade levels, academic workflows, and terminology for Creche–SHS or Higher Education institutions.',
+          'Models both nuclear biological links and extended household structures alongside spiritual milestones, welfare records, and zonal mapping.',
       },
       {
-        title: 'Unified SIS, LMS & Admissions',
+        title: 'QR Check-In & Absentee Rescue Workflows',
         detail:
-          'Manage student enrollment, programme placement, prospectus generation, class rosters, and digital transcripts end to end.',
+          'Generates QR member ID cards, tracks attendance streaks, and automatically assigns care teams when members miss consecutive services.',
       },
       {
-        title: 'AI-Assisted Analytics & Insights',
+        title: 'Secretariat, Post Office & Non-Profit Treasury',
         detail:
-          'Powered by Next-Gen Multimodal AI to synthesize class performance, draft academic feedback, and surface intervention priorities.',
+          'Digital Baptism/Marriage registers, inter-church transfer protocol, meeting minutes automation, and audited double-entry accounting.',
       },
       {
-        title: 'Gamified Student Experience & Finance',
+        title: 'Integrated Sanctuary Presentation Console',
         detail:
-          'Combines fee tracking, interactive Recharts reporting, and motivational student progression mechanics.',
+          'Built-in live projection booth supporting slide decks, lower-thirds, parallel Bible translations, and shape-note music lessons.',
       },
     ],
     techHighlights: [
       'React 19 & TypeScript',
-      'Firebase Cloud & Storage',
-      'Zustand State Engine',
-      'Google Gemini AI',
-      'KaTeX Math Support',
-      'Capacitor Mobile',
+      'Multi-Tenant Firestore',
+      'Offline-First Cache',
+      'Capacitor Android',
+      'QR ID Generation',
+      'Role-Based Security',
     ],
-    metrics: ['K-12 & Higher Ed Modes', 'Real-Time Cloud Sync', 'Role-Based Portals'],
-    liveUrl: 'https://dosagel-edu.web.app',
-    privacyUrl: 'https://georgeosafo-me.github.io/privacy-policy/school.html',
-  },
-  {
-    id: 'stemfinite-hub',
-    name: 'STEMfinite Learning Hub',
-    tagline: 'Gamified High-School STEM Platform, HoloBoard & AI Tutoring Engine',
-    category: 'EdTech & Schools',
-    platforms: ['Web Cloud', 'Android', 'Live Classroom'],
-    status: 'Live Platform',
-    accentColor: '#10B981',
-    gradientClass: 'from-emerald-500/20 via-teal-500/10 to-cyan-500/20',
-    badgeText: 'SF',
-    iconUrl: '/assets/products/stemfinite-icon.png',
-    summary:
-      'A futuristic "Mission Control" STEM learning ecosystem featuring Kofi AI Tutor, interactive HoloBoard live classrooms, curriculum packs, and Paystack-powered role subscriptions.',
-    problemSolved:
-      'High-school students struggle with abstract mathematics and science concepts outside class hours, while tutors lack interactive live digital tools tailored to local syllabi.',
-    keyFeatures: [
-      {
-        title: 'Kofi AI Tutor & Voice Synthesis',
-        detail:
-          'Generates rich step-by-step LaTeX-formatted explanations, spin-wheel drills, error-correction exercises, and spoken TTS guidance.',
-      },
-      {
-        title: 'HoloBoard Interactive Live Classroom',
-        detail:
-          'Real-time instructor whiteboard with Agora live classroom audio/video and persistent Class Codes for student cohorts.',
-      },
-      {
-        title: 'Scalable Multi-Subject Curriculum Engine',
-        detail:
-          'Hosts structured learning packs across Additional Mathematics, Core Mathematics, Physics, Chemistry, and General Science.',
-      },
-      {
-        title: 'Paystack Role-Based Billing',
-        detail:
-          'Automated onboarding and subscription tiers for students and instructors with Super Admin fee and feature controls.',
-      },
-    ],
-    techHighlights: [
-      'React 19 & Vite',
-      'Multimodal Gemini AI + TTS',
-      'Three.js 3D & KaTeX',
-      'Agora Live RTC',
-      'Paystack Billing',
-      'IndexedDB Offline Cache',
-    ],
-    metrics: ['5+ STEM Subject Tracks', 'Live HoloBoard Sync', 'AI + Audio Explanations'],
-    liveUrl: 'https://stemfinite-hub.web.app',
-    privacyUrl: 'https://georgeosafo-me.github.io/privacy-policy/school.html',
+    metrics: ['Multi-Tenant Isolation', 'v4.3 Production Release', 'Offline Read/Write Sync'],
+    liveUrl: 'https://el-dosage-cocmgmt.web.app',
+    privacyUrl: 'https://georgeosafo-me.github.io/privacy-policy/church.html',
+    featuredOnHome: true,
   },
   {
     id: 'classdesk-gh',
     name: 'ClassDesk GH (GES STP)',
-    tagline: 'Offline-First Teacher Assessment, Dual-OCR Scanner & Analytics Companion',
+    tagline: 'Offline-First Teacher Assessment Suite with Dual Camera OCR & SBA Analytics',
     category: 'EdTech & Schools',
-    platforms: ['Android', 'iOS', 'Expo Mobile'],
+    platforms: ['Android', 'iOS', 'Offline SQLite'],
     status: 'Production',
-    accentColor: '#0EA5E9',
-    gradientClass: 'from-sky-500/20 via-blue-500/10 to-indigo-500/20',
-    badgeText: 'CD',
+    monogram: 'CD',
+    monogramTone: 'bg-[#19355E] text-white',
     iconUrl: '/assets/products/classdesk-icon.png',
     summary:
-      'Built for educators to manage multi-class student cohorts, compute A1–F9 grades, scan handwritten scoresheets with Dual Camera OCR, and sync securely offline-first.',
+      'Built for classroom educators to manage multiple cohorts, compute scaled A1–F9 assessments, digitize paper scoresheets via Dual Camera OCR, and generate printable transcripts completely offline.',
     problemSolved:
-      'Teachers spend hours manually transcribing paper scoresheets, computing scaled totals, and tracking GES academic weeks without reliable internet in classrooms.',
+      'Teachers spend evenings transcribing handwritten marksheets and computing scaled SBA totals without dependable classroom connectivity. ClassDesk GH automates capture, grading, grouping, and PDF reporting locally on the device.',
     keyFeatures: [
       {
-        title: 'Dual Camera OCR Scanning',
+        title: 'Dual Camera OCR Digitization',
         detail:
-          'Capture physical scoresheets to auto-fill assessment columns, or photograph a physical roster to bulk-import student names and index numbers.',
+          'Photograph physical scoresheets to auto-populate assessment columns, or scan printed class lists to bulk-import student names and index numbers.',
       },
       {
-        title: 'Offline SQLite + Cloud Backup',
+        title: '100% Offline SQLite Engine + Cloud Backup',
         detail:
-          'Works 100% offline in the classroom using local SQLite storage with optional Firebase cloud sync and JSON backup/restore.',
+          'Every class, student, and score lives in a fast on-device SQLite database with optional Firebase cloud sync and JSON archive export.',
       },
       {
-        title: 'Group Heatmaps & Grade Analytics',
+        title: 'Collaborative Grouping & Performance Heatmaps',
         detail:
-          'Interactive grade distribution charts, trajectory graphs, and collaborative group heatmaps to spot learning gaps immediately.',
+          'Organize balanced student study groups, assign group assessments, and inspect visual grade distribution and trajectory charts.',
       },
       {
-        title: 'AI Class Insights & PDF Transcripts',
+        title: 'GES Academic Timeline & Official PDF Transcripts',
         detail:
-          'Surfaces at-risk students with actionable teaching strategies and exports official printable PDF transcripts and CSV sheets.',
+          'Tracks academic weeks automatically from reopening dates and exports formatted PDF transcripts and CSV spreadsheets.',
       },
     ],
     techHighlights: [
       'React Native / Expo',
-      'Local SQLite Engine',
-      'Dual Camera OCR',
-      'Multimodal AI Insights',
-      'Firebase Sync',
-      'Paystack Support',
+      'Local SQLite Database',
+      'Camera Vision OCR',
+      'Automated SBA Scaling',
+      'Firebase Backup',
+      'PDF & CSV Export',
     ],
-    metrics: ['100% Offline Classroom Mode', 'Dual OCR Auto-Fill', 'PDF & CSV Reports'],
-  },
-  {
-    id: 'el-dosage-church',
-    name: 'El-Dosage Church Cloud',
-    tagline: 'Multi-Tenant Ministry OS for Administration, Pastoral Care & Live Media',
-    category: 'Ministry & Community',
-    platforms: ['Web Cloud', 'Android', 'Media Booth'],
-    status: 'Enterprise Ready',
-    accentColor: '#8B5CF6',
-    gradientClass: 'from-violet-500/20 via-purple-500/10 to-indigo-500/20',
-    badgeText: 'ED',
-    iconUrl: '/assets/products/eldosage-church-icon.png',
-    summary:
-      'An Aero-Glass, multi-tenant Ministry Operating System uniting wholistic member registries, Dual-Layer Family Engines, QR attendance rescue, non-profit accounting, and live sanctuary presentation.',
-    problemSolved:
-      'Churches rely on separate spreadsheets, accounting software, and presentation tools that miss pastoral relationships and inter-congregational workflows.',
-    keyFeatures: [
-      {
-        title: 'Dual-Layer Family & Membership Engine',
-        detail:
-          'Models nuclear and extended household links, spiritual milestones, welfare needs, and geolocation zones for targeted pastoral care.',
-      },
-      {
-        title: 'QR Attendance & Absentee Rescue',
-        detail:
-          'High-speed QR member ID check-in with streak tracking and automated follow-up team assignments for absentees.',
-      },
-      {
-        title: 'Secretariat, Post Office & Treasury',
-        detail:
-          'Digital Baptism/Marriage registers, inter-church transfer letters, AI meeting minutes, and double-entry non-profit accounting.',
-      },
-      {
-        title: 'Built-In Broadcast Presentation Booth',
-        detail:
-          'Live projection console supporting .pptx slides, broadcast lower-thirds, Bible scholarship tools, and Shape-Note singing lessons.',
-      },
-    ],
-    techHighlights: [
-      'React 19 & Aero Glass UI',
-      'Multi-Tenant Firestore',
-      'Offline-First Caching',
-      'QR ID Card System',
-      'AI Meeting Minutes',
-      'Live Media Console',
-    ],
-    metrics: ['Multi-Tenant Isolation', 'v4.3+ Production Suite', 'Built-In Media Booth'],
-    liveUrl: 'https://el-dosage-cocmgmt.web.app',
-    privacyUrl: 'https://georgeosafo-me.github.io/privacy-policy/church.html',
-  },
-  {
-    id: 'el-dosage-hymnal',
-    name: 'El-Dosage Hymnal',
-    tagline: 'Bilingual (Twi & English) Offline Digital Hymnal & Worship Companion',
-    category: 'Ministry & Community',
-    platforms: ['Android', 'Web PWA'],
-    status: 'Production',
-    accentColor: '#EC4899',
-    gradientClass: 'from-pink-500/20 via-rose-500/10 to-amber-500/20',
-    badgeText: 'EH',
-    iconUrl: '/assets/products/eldosage-church-icon.png',
-    summary:
-      'A fast, distraction-free digital hymnal providing instant offline access to bilingual Twi and English hymns, structured lyrics search, and worship-ready typography.',
-    problemSolved:
-      'Worshippers and song leaders often lack synchronized bilingual hymnals with instant full-text lyric lookup and clear screen readability during services.',
-    keyFeatures: [
-      {
-        title: 'Bilingual Twi & English Collections',
-        detail:
-          'Structured song catalog enabling seamless switching and search across Twi and English hymnbooks.',
-      },
-      {
-        title: 'Instant Offline Search & Indexing',
-        detail:
-          'Search by hymn number, title, or remembered lyric fragment in milliseconds without an active internet connection.',
-      },
-      {
-        title: 'Shape-Note & Musical Reference',
-        detail:
-          'Supports tonic/solfa and shape-note notation metadata for congregational singing training and choir rehearsals.',
-      },
-      {
-        title: 'Zero-Tracking Local Privacy',
-        detail:
-          'Built with local-first preferences and clean presentation without intrusive ads or unnecessary permissions.',
-      },
-    ],
-    techHighlights: [
-      'React & TypeScript',
-      'Offline-First Data Store',
-      'Firebase Hosting',
-      'Capacitor Android',
-      'Bilingual Search Index',
-    ],
-    metrics: ['Offline Bilingual Index', 'Zero Ad Tracking', 'Instant Number Lookup'],
-    liveUrl: 'https://the-church-songs.web.app',
-    privacyUrl: 'https://georgeosafo-me.github.io/privacy-policy/hymnal.html',
+    metrics: ['Zero-Internet Classroom Operation', 'Dual OCR Roster & Score Scan', 'A1–F9 SBA Engine'],
+    featuredOnHome: true,
   },
   {
     id: 'prokey-keyboard',
     name: 'ProKey Smart Keyboard',
-    tagline: 'Native Android System Keyboard with Built-In AI Math Solver & Live Calculator',
+    tagline: 'Native Android System Keyboard with Scientific Math Solver & Live Calculator',
     category: 'Productivity & Mobile',
-    platforms: ['Native Android IME', 'Jetpack Compose'],
+    platforms: ['Native Android IME', 'Kotlin / Compose'],
     status: 'Native Android',
-    accentColor: '#6366F1',
-    gradientClass: 'from-indigo-500/20 via-blue-500/10 to-purple-500/20',
-    badgeText: 'PK',
+    monogram: 'PK',
+    monogramTone: 'bg-[#1B2436] text-slate-100',
     iconUrl: '/assets/products/prokey-icon.png',
     screenshots: [
       {
-        src: '/assets/products/prokey-math.png',
-        caption: 'Built-in Scientific AI Math Solver & Live KaTeX Equation Rendering',
+        src: '/assets/products/prokey-math.webp',
+        caption: 'In-Keyboard Scientific Math Layout & Native KaTeX Equation Evaluation',
       },
       {
-        src: '/assets/products/prokey-qwerty.png',
-        caption: 'Smart Glide QWERTY Layout with Dynamic Frosted Popups',
+        src: '/assets/products/prokey-qwerty.webp',
+        caption: 'Precision QWERTY Glide Layout with Long-Press Secondary Popups',
       },
     ],
     summary:
-      'A high-performance Android Input Method Service (IME) built with Jetpack Compose that puts glide typing, a live expression calculator, D-Pad precision editing, and an AI Math Solver directly inside your keyboard.',
+      'A native Android InputMethodService engineered in Kotlin and Jetpack Compose that integrates swipe typing, real-time expression calculation, D-Pad cursor control, and KaTeX scientific math directly into any app.',
     problemSolved:
-      'Students, coders, and professionals constantly switch between messaging apps, calculators, and AI browsers just to compute expressions or format equations.',
+      'Students, engineers, and technical writers constantly leave their active chat or document to calculate expressions or type mathematical symbols. ProKey brings full calculation and equation solving directly into the system keyboard.',
     keyFeatures: [
       {
-        title: 'Scientific AI Math Solver & KaTeX',
+        title: 'Scientific Math Boards & KaTeX Rendering',
         detail:
-          'Dedicated math keyboards for Algebra, Calculus, Statistics, and Chemistry with AI equation solving and crisp KaTeX rendering right above the keys.',
+          'Dedicated symbol decks for Calculus, Linear Algebra, Statistics, and Chemistry with crisp equation preview and step-by-step evaluation.',
       },
       {
-        title: 'Integrated Live Calculator Bar',
+        title: 'Live Expression Calculator Strip',
         detail:
-          'Evaluate expressions in real time as you type, manage memory (MC/MR/M+/M-), and tap INS to insert answers into any app.',
+          'Evaluates arithmetic and parenthesized expressions as you type, supports memory registers (MC/MR/M+/M-), and inserts results in one tap.',
       },
       {
-        title: 'Smart Glide & Frosted Popups',
+        title: 'Glide Typing & Dynamic Touch Mapping',
         detail:
-          'Coordinate-mapped swipe typing paired with zero-latency long-press popups and predictive bigram dictionaries.',
+          'Responsive swipe word prediction paired with centered index-0 long-press popups for rapid symbol entry without lifting a finger.',
       },
       {
-        title: 'Precision D-Pad & Editing Cockpit',
+        title: 'Precision D-Pad Editing Cockpit',
         detail:
-          'Granular cursor navigation with one-tap Select All, Copy, Cut, Paste, Undo, Redo, and clipboard history.',
+          'Character-level directional cursor controls with dedicated Cut, Copy, Paste, Select All, Undo, and Redo keys.',
       },
     ],
     techHighlights: [
       'Kotlin & Jetpack Compose',
       'Android InputMethodService',
-      'ViewModel & StateFlow',
-      'KaTeX Native Rendering',
-      'On-Device Dictionary',
-      'Multimodal AI Solver',
+      'StateFlow Architecture',
+      'KaTeX Math Typography',
+      'On-Device Bigram Dictionary',
     ],
-    metrics: ['120Hz Jetpack Compose UI', 'System-Wide IME', 'Local-First Dictionary'],
+    metrics: ['120Hz Native Compose UI', 'System-Wide Android IME', 'Local-First Dictionary Privacy'],
     privacyUrl: 'https://georgeosafo-me.github.io/privacy-policy/prokey.html',
+    featuredOnHome: true,
   },
   {
-    id: 'letterland-trace',
-    name: 'LetterLand Trace',
-    tagline: 'Multisensory Early-Childhood Literacy, Numeracy & Handwriting App',
+    id: 'stemfinite-hub',
+    name: 'STEMfinite Learning Hub',
+    tagline: 'Interactive High-School STEM Platform, Live HoloBoard & Guided Curriculum Engine',
     category: 'EdTech & Schools',
-    platforms: ['Android', 'iOS', 'Tablet'],
-    status: 'Production',
-    accentColor: '#F59E0B',
-    gradientClass: 'from-amber-500/20 via-orange-500/10 to-yellow-500/20',
-    badgeText: 'LL',
-    iconUrl: '/assets/products/letterland-icon.png',
+    platforms: ['Web Cloud', 'Android', 'Live RTC'],
+    status: 'Live Cloud',
+    monogram: 'SF',
+    monogramTone: 'bg-[#0F363D] text-[#5CE1E6]',
+    iconUrl: '/assets/products/stemfinite-icon.png',
     summary:
-      'A joyful early-childhood learning world combining guided stroke-by-stroke handwriting, phonics audio rewards, cultural storytelling, and interactive numeracy games.',
+      'A structured STEM learning platform combining curriculum-aligned lesson packs, live instructor HoloBoard whiteboards, persistent classroom rosters, and guided mathematical problem solving.',
     problemSolved:
-      'Young learners need tactile, culturally relevant guidance to master letter formation, number recognition, and everyday counting without passive screen time.',
+      'High-school learners often lack interactive practice outside school hours, while tutors need live digital whiteboards and automated mastery diagnostics aligned with Core & Additional Mathematics, Physics, and Chemistry.',
     keyFeatures: [
       {
-        title: 'Guided Stroke & Tracing Engine',
+        title: 'Multi-Subject Validated Curriculum Packs',
         detail:
-          'High-speed touch canvas with directional guides, progressive star mastery, and visual feedback for letters and numbers.',
+          'Structured modules covering Additional Mathematics, Core Mathematics, Physics, Chemistry, and General Science with automated diagram & explainer quality checks.',
       },
       {
-        title: 'Multisensory Voice & SFX Rewards',
+        title: 'Guided Step-by-Step Tutor & Voice Explanations',
         detail:
-          'Synchronized character voice prompts, celebratory audio effects, and personalized encouragement badges.',
+          'Delivers LaTeX-formatted conceptual breakdowns, error-spotting drills, and spoken audio walkthroughs.',
       },
       {
-        title: 'Cultural Numeracy & Discovery Worlds',
+        title: 'HoloBoard Live Virtual Classroom',
         detail:
-          'Themed zones including Alphabet Forest, Number City (featuring authentic local currency recognition), and Thinking Island.',
+          'Real-time collaborative whiteboard with Agora voice/video sessions and permanent Class Codes for instructor cohorts.',
       },
       {
-        title: 'Parent & Educator Command Centre',
+        title: 'Role-Based Paystack Subscription Engine',
         detail:
-          'Assign custom activities, track competency milestones, and manage child-safe learning sessions.',
+          'Differentiated student and instructor plans with administrative fee and feature controls.',
       },
     ],
     techHighlights: [
-      'React Native / Expo SDK 54',
-      'High-FPS Gesture Canvas',
-      'Synchronized Audio Engine',
-      'Custom Curriculum Packs',
-      'Tablet Optimized',
+      'React 19 & Vite',
+      'KaTeX & Math.js',
+      'Three.js Interactive Visuals',
+      'Agora Live RTC',
+      'Paystack Billing',
+      'Capacitor Android',
     ],
-    metrics: ['Preschool & KG Ready', 'Custom Voice Audio', 'Multi-World Curriculum'],
+    metrics: ['5 STEM Subject Domains', 'Automated Content Linting', 'Live Instructor Command'],
+    liveUrl: 'https://stemfinite-hub.web.app',
+    privacyUrl: 'https://georgeosafo-me.github.io/privacy-policy/school.html',
+    featuredOnHome: true,
+  },
+  {
+    id: 'dosagel-edu',
+    name: 'DosagelEdu',
+    tagline: 'Dual-Mode Institutional Management Platform for K-12 & Higher Education',
+    category: 'EdTech & Schools',
+    platforms: ['Web Cloud', 'Android', 'Admin Suite'],
+    status: 'Production',
+    monogram: 'DE',
+    monogramTone: 'bg-[#26234B] text-[#F2B84B]',
+    iconUrl: '/assets/products/dosageledu-icon.png',
+    summary:
+      'A single-codebase institutional command center serving both K-12 schools (Creche–SHS) and Higher Education colleges, dynamically adapting terminology, grading models, admissions, and financial workflows.',
+    problemSolved:
+      'Educational institutions outgrow disconnected spreadsheets and rigid single-tier portals. DosagelEdu consolidates admissions, student records, academic reporting, and fee management into one adaptable platform.',
+    keyFeatures: [
+      {
+        title: 'Adaptive K-12 & Tertiary Modes',
+        detail:
+          'Switches seamlessly between term-based K-12 report cards and semester/programme credit structures for colleges.',
+      },
+      {
+        title: 'End-to-End Admissions & Prospectus Workflow',
+        detail:
+          'Handles digital applicant intake, programme placement, photo capture, and automated prospectus issuance.',
+      },
+      {
+        title: 'Academic Analytics & Executive Reporting',
+        detail:
+          'Cohort performance dashboards, automated transcript generation, and data-driven academic summaries.',
+      },
+      {
+        title: 'Fee Tracking & Multi-Role Access',
+        detail:
+          'Dedicated views for administrators, faculty, students, and parents backed by strict role permissions.',
+      },
+    ],
+    techHighlights: [
+      'React 19 & TypeScript',
+      'Firebase Auth & Firestore',
+      'Zustand State Management',
+      'Recharts Analytics',
+      'QR Verification',
+    ],
+    metrics: ['Dual K-12 & College Engine', 'Unified SIS + Finance', 'Cloud + Android Build'],
+    liveUrl: 'https://dosagel-edu.web.app',
+    privacyUrl: 'https://georgeosafo-me.github.io/privacy-policy/school.html',
+  },
+  {
+    id: 'el-dosage-hymnal',
+    name: 'El-Dosage Hymnal',
+    tagline: 'Bilingual (Twi & English) Offline Digital Hymnal & Musical Companion',
+    category: 'Ministry & Community',
+    platforms: ['Android', 'Web PWA'],
+    status: 'Production',
+    monogram: 'EH',
+    monogramTone: 'bg-[#0E2447] text-[#E6BA5A]',
+    iconUrl: '/assets/products/eldosage-hymnal-icon.png',
+    summary:
+      'A fast, offline-first bilingual hymnal delivering instant number, title, and lyric search across Twi and English collections with musical notation metadata and clean sanctuary readability.',
+    problemSolved:
+      'Song leaders and congregants need reliable offline access to parallel Twi and English hymn lyrics without ad clutter or network lag during worship services.',
+    keyFeatures: [
+      {
+        title: 'Synchronized Twi & English Hymnals',
+        detail:
+          'Curated bilingual lyrics catalog allowing effortless lookup and side-by-side worship reference.',
+      },
+      {
+        title: 'Millisecond Offline Full-Text Search',
+        detail:
+          'Jump directly by hymn number or search any remembered phrase offline.',
+      },
+      {
+        title: 'Shape-Note & Choir Rehearsal Metadata',
+        detail:
+          'Supports musical pitch and notation references for song leadership training.',
+      },
+      {
+        title: 'Distraction-Free Sanctuary Typography',
+        detail:
+          'High-contrast light and night reading modes with adjustable font sizing and zero third-party tracking.',
+      },
+    ],
+    techHighlights: [
+      'React & TypeScript',
+      'Offline Local Storage',
+      'Firebase Hosting',
+      'Capacitor Android APK',
+    ],
+    metrics: ['100% Offline Lyrics Index', 'Bilingual Twi & English', 'Zero Ad SDKs'],
+    liveUrl: 'https://the-church-songs.web.app',
+    privacyUrl: 'https://georgeosafo-me.github.io/privacy-policy/hymnal.html',
+  },
+  {
+    id: 'kci-publishing-manim',
+    name: 'KCI Book Series & Manim Studio',
+    tagline: 'Publication-Grade LaTeX Textbooks, Multi-Variant Exam Banks & STEM Video Engine',
+    category: 'STEM Publishing & Media',
+    platforms: ['Print & PDF', '1080p Video', 'XeLaTeX / Python'],
+    status: 'Production',
+    monogram: 'KC',
+    monogramTone: 'bg-[#264032] text-[#E8C17A]',
+    screenshots: [
+      {
+        src: '/assets/products/kci-book-cover.webp',
+        caption: 'Programmatically Typeset Print-Ready Workbook Cover from the KCI Series',
+      },
+    ],
+    summary:
+      'An automated publishing and educational animation studio producing print-ready textbooks (KCI Early Years–Primary Series & Senior High Mathematics), randomized 6-variant exam papers, and 1080p Manim math videos.',
+    problemSolved:
+      'Conventional desktop publishing struggles with complex mathematical notation, calibrated handwriting staves, randomized exam versions, and synchronized STEM animation.',
+    keyFeatures: [
+      {
+        title: 'Custom XeLaTeX Book Classes & Workbooks',
+        detail:
+          'Bespoke packages (dosagemath & KCI templates) spanning Literacy, Numeracy, Natural Science, Applied Engineering, Logic & Pre-Coding, and SHS Mathematics.',
+      },
+      {
+        title: 'Multi-Variant Exam & Marking-Scheme Generator',
+        detail:
+          'Compiles 6 distinct randomized MCQ/structured variants (A4 2-up & A5 booklets) plus matched answer keys from a single source file.',
+      },
+      {
+        title: '16:9 & 9:16 Programmatic Manim Animations',
+        detail:
+          'Python-driven mathematical explainer videos featuring dual-level engineering blueprint grids, Palatino/Mathpazo formulas, and zero-drift FFmpeg audio sync.',
+      },
+      {
+        title: 'ISBN Print Production & Vector Diagrams',
+        detail:
+          'High-precision TikZ geometric illustrations, calibrated ruling lines, and 600 DPI press-ready output.',
+      },
+    ],
+    techHighlights: [
+      'XeLaTeX & TikZ',
+      'Custom .cls / .sty Systems',
+      'Python & Manim',
+      'FFmpeg Mastering',
+      'Node Automated Build Scripts',
+    ],
+    metrics: ['Multi-Subject Book Series', '6-Variant Exam Automation', '1080p Widescreen & Vertical Video'],
   },
   {
     id: 'provision-pos-hikanotes',
     name: 'Provision POS & Hikanotes Store',
-    tagline: 'Offline-First Retail Point-of-Sale & Multi-Branch Mobile Commerce Suite',
+    tagline: 'Offline-First Retail Point-of-Sale Terminal & Multi-Branch Mobile Storefront',
     category: 'Retail & Commerce',
-    platforms: ['Web POS', 'Fastify Server', 'Android Storefront'],
+    platforms: ['Web POS', 'Fastify + SQLite', 'Android Storefront'],
     status: 'Production',
-    accentColor: '#14B8A6',
-    gradientClass: 'from-teal-500/20 via-emerald-500/10 to-sky-500/20',
-    badgeText: 'PP',
+    monogram: 'PP',
+    monogramTone: 'bg-[#1F3A33] text-[#D49B4B]',
     summary:
-      'An integrated retail commerce pair: an offline-resilient browser POS terminal with event-sourced outbox sync alongside a full-featured native mobile storefront.',
+      'A complete retail commerce stack pairing an event-sourced offline checkout register (Provision POS) with a customer-facing mobile shopping app (Hikanotes Store).',
     problemSolved:
-      'Growing retail shops lose sales and inventory accuracy when internet drops or when in-store registers are disconnected from mobile customer ordering.',
+      'Retail counters cannot afford to halt sales during internet outages, yet owners still need shift accountability, void PIN controls, and synchronized multi-branch stock.',
     keyFeatures: [
       {
-        title: 'Offline-First Event Outbox POS',
+        title: 'Event-Sourced Outbox Sync Engine',
         detail:
-          'Dexie IndexedDB + SQLite sync engine records every sale, cash float, and stock adjustment offline and reconciles cleanly when online.',
+          'Records sales, cash floats, and stock adjustments locally in IndexedDB and reconciles deterministically with the Fastify/SQLite server.',
       },
       {
-        title: 'Register Shifts, Receipts & Void Controls',
+        title: 'Shift Accountability & Manager Void PINs',
         detail:
-          'Open/close register shifts, compute change, print clean formatted receipts, and enforce manager PIN authorization on voided sales.',
+          'Enforces register shift open/close balances, formatted receipt printing, and PIN-authorized sale void auditing.',
       },
       {
-        title: 'Hikanotes Mobile Storefront',
+        title: 'Hikanotes Mobile Commerce App',
         detail:
-          'Native Expo shopping app with multi-branch stock visibility, product comparison, wishlists, promo engines, and order tracking.',
+          'Native Expo storefront with branch selector, product comparison, wishlists, promotions, and offline order queuing.',
       },
       {
-        title: 'Admin Inventory & Backup Tools',
+        title: 'Daily Reports & Instant Catalog Backups',
         detail:
-          'Real-time sales-today reporting, stock adjustments, and one-click JSON catalog backup and restore.',
+          'Live daily revenue summaries, inventory delta adjustments, and portable JSON catalog backup/restore.',
       },
     ],
     techHighlights: [
-      'React 19 + Fastify API',
+      'React 19 + Fastify 5',
       'Dexie IndexedDB + SQLite',
-      'Event-Sourced Sync',
-      'Expo Mobile Storefront',
-      'PIN Void Auditing',
+      'Outbox Event Sync',
+      'Expo React Native',
     ],
-    metrics: ['Zero-Downtime Checkout', 'Multi-Branch Inventory', 'POS + Mobile App'],
+    metrics: ['Zero-Downtime Register', 'PIN-Audited Voids', 'POS + Mobile Storefront'],
   },
   {
-    id: 'stem-publishing-manim',
-    name: 'KCI Book Series & Manim Studio',
-    tagline: 'Publication-Grade LaTeX Textbooks, Automated Exam Banks & STEM Animations',
-    category: 'STEM Publishing & Media',
-    platforms: ['Print / PDF', '1080p Video', 'Web Prototypes'],
+    id: 'letterland-trace',
+    name: 'LetterLand Trace',
+    tagline: 'Multisensory Early-Childhood Handwriting, Phonics & Local Numeracy App',
+    category: 'EdTech & Schools',
+    platforms: ['Android', 'iOS', 'Tablet'],
     status: 'Production',
-    accentColor: '#F43F5E',
-    gradientClass: 'from-rose-500/20 via-pink-500/10 to-orange-500/20',
-    badgeText: 'KC',
+    monogram: 'LL',
+    monogramTone: 'bg-[#4A3219] text-[#F7C97E]',
     summary:
-      'An automated educational publishing and media pipeline producing full-color LaTeX textbooks (KCI & Senior High Mathematics series), multi-variant exam papers, and programmatic Manim math animations.',
+      'An interactive early-years learning app teaching stroke-by-stroke letter formation, phonics, and real-world numeracy (including authentic Ghana Cedi currency recognition) with voice encouragement.',
     problemSolved:
-      'Producing publication-grade STEM textbooks, differentiated exam variants, and visual math explainer videos manually is slow, error-prone, and costly.',
+      'Generic overseas kids’ apps rarely reflect local currency or structured classroom stroke order, and often bombard children with ads.',
     keyFeatures: [
       {
-        title: 'The KCI Series & Senior High Maths Books',
+        title: 'High-FPS Guided Stroke Canvas',
         detail:
-          'Custom LaTeX book classes covering Early Years Literacy, Numeracy, Natural Science, Applied Engineering, Logic & Pre-Coding, and SHS Mathematics.',
+          'Teaches proper directional stroke sequences with progressive star mastery and tactile visual cues.',
       },
       {
-        title: 'Multi-Variant Exam & Marking Scheme Engine',
+        title: 'Culturally Grounded Numeracy Worlds',
         detail:
-          'Generates randomized A5/A4 2-up MCQ variants, synchronized answer keys, and structured marking schemes from a single source.',
+          'Includes Alphabet Forest, Thinking Island, and Number City featuring real Ghana Cedi coin and banknote counting activities.',
       },
       {
-        title: '16:9 & 9:16 Manim STEM Animations',
+        title: 'Synchronized Voice & Audio Feedback',
         detail:
-          'Programmatic mathematical video production with dual-level engineering grids, synchronized narration, and crisp mathpazo typography.',
+          'Custom-generated spoken guidance and non-overlapping sound effects tailored for young learners.',
       },
       {
-        title: 'Custom Brand & Media Assets',
+        title: 'Parent & Teacher Command Centre',
         detail:
-          'Vector TikZ architectural diagrams, institutional letterheads, and print-ready 600 DPI promotional artwork.',
+          'Create custom tracing assignments and review per-child competency progress.',
       },
     ],
     techHighlights: [
-      'XeLaTeX & Custom .cls/.sty',
-      'TikZ Vector Graphics',
-      'Python & Manim Engine',
-      'FFmpeg Audio-Video Sync',
-      'Automated Exam Variants',
+      'React Native / Expo SDK 54',
+      'New Architecture Enabled',
+      'Optimized Gesture Canvas',
+      'Voice Audio Registry',
     ],
-    metrics: ['Multi-Volume Book Series', '16:9 & 9:16 Video Ready', '6-Variant Exam Engine'],
+    metrics: ['Preschool & KG Curriculum', 'Ad-Free Child Safety', 'Local Currency Numeracy'],
   },
   {
-    id: 'dosagel-ai-lab',
-    name: 'Dosagel AI Lab & Training',
-    tagline: 'Applied Multimodal AI Pipelines, OCR Automation & Institutional AI Training',
-    category: 'AI Innovations',
-    platforms: ['Cloud AI APIs', 'Android', 'Workshops'],
-    status: 'Enterprise Ready',
-    accentColor: '#22D3EE',
-    gradientClass: 'from-cyan-500/20 via-sky-500/10 to-blue-500/20',
-    badgeText: 'AI',
+    id: 'integrity-doscan',
+    name: 'Integrity DoScan & AI Pipelines',
+    tagline: 'Native Android Document Analysis, Linguistic Metrics & Vision OCR Tooling',
+    category: 'AI & Automation',
+    platforms: ['Native Android', 'Kotlin', 'Cloud AI APIs'],
+    status: 'Native Android',
+    monogram: 'DS',
+    monogramTone: 'bg-[#1D2D27] text-[#9ED5B8]',
     summary:
-      'Our dedicated AI R&D and training division—transforming cutting-edge multimodal models into reliable OCR pipelines, structured tutors, and practical workforce AI training.',
+      'Specialized document intelligence and OCR utilities built in Kotlin and TypeScript—combining statistical linguistic metrics (burstiness, lexical perplexity) with structured AI evaluation and rewriting workflows.',
     problemSolved:
-      'Organizations know AI matters but struggle to move beyond generic chat prompts into reliable, domain-accurate workflows and confident staff adoption.',
+      'Educators and editors need transparent sentence-level document diagnostics and structured digitization pipelines rather than opaque black-box scores.',
     keyFeatures: [
       {
-        title: 'Structured JSON & LaTeX AI Pipelines',
+        title: 'Sentence-Level Linguistic & Similarity Engine',
         detail:
-          'Schema-enforced AI generation engines that output clean, parseable mathematical notation, lesson modules, and analytics without formatting breakage.',
+          'Computes sentence-length burstiness, lexical perplexity, history similarity, and sentence-by-sentence probability breakdowns.',
       },
       {
-        title: 'Document & Scoresheet Vision OCR',
+        title: 'Document Extraction & Guided Revision',
         detail:
-          'Turn physical handwritten tables, student rosters, and institutional forms into validated digital database rows via mobile cameras.',
+          'Extracts text cleanly for review, comparison against local history, and structured editorial refinement.',
       },
       {
-        title: 'Integrity & Document Analysis Tools',
+        title: 'Production Vision-to-Schema Workflows',
         detail:
-          'Linguistic burstiness, lexical diversity, and similarity analysis engines (built in Kotlin/Android) for academic document review.',
-      },
-      {
-        title: 'Hands-On AI Workshops & Training',
-        detail:
-          'Practical bootcamps for schools, ministries, and SMEs on AI-assisted instruction, workflow automation, and responsible deployment.',
+          'Powers camera-based tabular extraction and sanitized JSON/LaTeX outputs across Dosagel Systems platforms.',
       },
     ],
     techHighlights: [
-      'Google Gemini & Claude APIs',
-      'Vision-to-Database OCR',
-      'Schema-Validated Outputs',
-      'Voice TTS Pipelines',
-      'Executive & Faculty Training',
+      'Kotlin & Jetpack Compose',
+      'Statistical Text Metrics',
+      'Multimodal Gemini APIs',
+      'Local Scan History',
     ],
-    metrics: ['Production AI Systems', 'Custom Team Bootcamps', 'Domain-Safe Guardrails'],
+    metrics: ['Sentence-Level Granularity', 'On-Device Metrics + Cloud AI', 'Native Kotlin Speed'],
   },
 ];
 
 export const SERVICES: ServiceItem[] = [
   {
-    id: 'custom-apps',
-    title: 'Custom Mobile & Cloud SaaS Engineering',
+    id: 'custom-software',
+    code: '01',
+    title: 'Custom Mobile & Cloud Systems Engineering',
     subtitle: 'Offline-First Android, iOS & Multi-Tenant Web Platforms',
-    iconName: 'smartphone',
-    accentClass: 'text-sky-400 bg-sky-500/10 border-sky-500/25',
     description:
-      'From native Android InputMethodServices in Jetpack Compose to React 19 + Firebase multi-tenant web platforms, we engineer resilient software built to perform smoothly on every device—even offline.',
+      'We architect and ship dependable production software—from native Kotlin/Jetpack Compose Android apps and Expo mobile tools to multi-tenant React 19 + Firebase/Fastify cloud suites.',
     deliverables: [
-      'Native Android (Kotlin / Jetpack Compose) & Cross-Platform Expo Apps',
-      'React 19 + TypeScript Web Portals with Aero-Glass Design Systems',
-      'Offline-First SQLite / IndexedDB Architecture with Cloud Sync',
-      'Google Play Store & Web Hosting Deployment Readiness',
+      'Native Android (Kotlin / Compose) & Cross-Platform Mobile Applications',
+      'Multi-Tenant Web Platforms with Role-Based Access Control',
+      'Offline-First SQLite & IndexedDB Event-Sync Architectures',
+      'Release Signing, Play Store Packaging & Cloud Hosting Deployment',
     ],
-    idealFor: 'Startups, growing enterprises, and organizations needing dependable custom software.',
+    idealFor: 'Organizations and founders needing resilient software built for real network conditions.',
   },
   {
-    id: 'ai-innovations-training',
-    title: 'AI Innovations, Custom Agents & Team Training',
-    subtitle: 'Applied Multimodal AI Integration & Workforce Upskilling',
-    iconName: 'sparkles',
-    accentClass: 'text-cyan-400 bg-cyan-500/10 border-cyan-500/25',
-    description:
-      'We build production AI features—from camera OCR data capture and interactive STEM tutors to automated reporting—and train your staff to leverage AI safely and effectively every day.',
-    deliverables: [
-      'Custom Multimodal AI Assistants & Domain Knowledge Integration',
-      'Camera Vision OCR for Scoresheets, Receipts & Physical Forms',
-      'Voice TTS & Automated Assessment/Content Pipelines',
-      'On-Site & Virtual AI Fluency Workshops for Teams & Educators',
-    ],
-    idealFor: 'Schools, corporate teams, ministries, and leaders ready to adopt practical AI.',
-  },
-  {
-    id: 'institutional-transformation',
+    id: 'institutional-deployment',
+    code: '02',
     title: 'Institutional Digital Transformation',
-    subtitle: 'Complete Ecosystems for Schools, Churches & Organizations',
-    iconName: 'building',
-    accentClass: 'text-violet-400 bg-violet-500/10 border-violet-500/25',
+    subtitle: 'Turnkey Rollout for Schools, Ministries & Retail Operations',
     description:
-      'Deploy our proven flagship platforms—DosagelEdu, ClassDesk GH, or El-Dosage Church Cloud—tailored to your institution’s structure, branding, data migration, and staff workflows.',
+      'Adopt our proven platforms—DosagelEdu, ClassDesk GH, El-Dosage Church Suite, or Provision POS—configured around your institution’s workflows, branding, historical records, and staff roles.',
     deliverables: [
-      'White-Label or Dedicated Multi-Tenant Portal Setup',
-      'Legacy Spreadsheet & Paper Record Migration',
-      'Role-Based Access Control, QR ID Cards & Financial Registers',
-      'Ongoing Technical Support & Administrator Onboarding',
+      'Dedicated Tenant Provisioning, Custom Domain & Brand Configuration',
+      'Migration of Existing Spreadsheets, Registers & Product Catalogs',
+      'QR ID Card Systems, Assessment Structures & Financial Chart Setup',
+      'Hands-On Staff Onboarding & Long-Term Technical Support',
     ],
-    idealFor: 'K-12 schools, colleges, church networks, and non-profits.',
+    idealFor: 'K-12 schools, colleges, church networks, and multi-branch retailers.',
   },
   {
-    id: 'retail-pos-payments',
-    title: 'Retail POS, Storefronts & Payment Systems',
-    subtitle: 'Local-First Point-of-Sale, Inventory & Paystack Integration',
-    iconName: 'shoppingBag',
-    accentClass: 'text-emerald-400 bg-emerald-500/10 border-emerald-500/25',
+    id: 'ui-ux-brand-systems',
+    code: '03',
+    title: 'Product UI/UX Audit & Design Engineering',
+    subtitle: 'Interface Refactoring, Ergonomics & Visual System Coherence',
     description:
-      'Modernize retail operations and subscription businesses with offline-resilient checkout terminals, multi-branch mobile storefronts, and automated Paystack / Mobile Money payment flows.',
+      'We transform cluttered or generic AI-generated prototypes into sharp, credible, brand-aligned software—optimizing mobile keyboard ergonomics, high-density data tables, and visual hierarchy.',
     deliverables: [
-      'Offline-First Web & Tablet POS with Shift & Void Controls',
-      'Mobile Customer Storefronts with Multi-Branch Inventory',
-      'Paystack Subscription, Fee Collection & Receipt Automation',
-      'Real-Time Daily Sales Analytics & JSON Backup Safeguards',
+      'UI/UX Critique & Elimination of Generic Template Patterns',
+      'Brand-Anchored Design Tokens, Typography & Component Systems',
+      'Mobile Data-Entry Ergonomics & Offline State Feedback Design',
+      'High-Craft Brand Assets, App Icons & Store Listing Visuals',
     ],
-    idealFor: 'Retail stores, pharmacies, bookshops, and subscription platforms.',
+    idealFor: 'Teams whose working product needs executive polish and effortless usability.',
   },
   {
-    id: 'stem-publishing-media',
-    title: 'STEM Curriculum, LaTeX Publishing & Manim Video',
-    subtitle: 'Publication-Grade Books, Exam Engines & Educational Animations',
-    iconName: 'bookOpen',
-    accentClass: 'text-rose-400 bg-rose-500/10 border-rose-500/25',
+    id: 'applied-ai-automation',
+    code: '04',
+    title: 'Applied AI, Vision OCR & Workflow Automation',
+    subtitle: 'Domain-Accurate Multimodal Integration',
     description:
-      'Transform complex curriculum standards into beautifully typeset LaTeX textbooks, multi-variant assessment banks, and crystal-clear 1080p mathematical animations.',
+      'Embed practical AI that solves measurable operational bottlenecks: camera scoresheet and form digitization, schema-safe STEM tutoring engines, voice guidance, and document analysis.',
     deliverables: [
-      'Custom LaTeX Textbook & Workbook Design (Print & Digital PDF)',
-      'Multi-Variant Exam Papers with Automated Marking Schemes',
-      '16:9 Classroom & 9:16 Vertical Manim STEM Explainer Videos',
-      'Curriculum Mapping & Digital Interactive Lesson Packs',
+      'Camera-to-Database OCR Pipelines for Physical Forms & Scoresheets',
+      'Schema-Validated AI Generators with KaTeX & Markdown Rendering',
+      'Custom Domain Assistants with Guardrails & Cost Controls',
+      'Paystack Subscription & Automated Billing Workflows',
     ],
-    idealFor: 'Publishers, academies, STEM authors, and educational creators.',
+    idealFor: 'EdTech teams, administrative secretariats, and data-heavy operations.',
+  },
+  {
+    id: 'stem-publishing-video',
+    code: '05',
+    title: 'STEM Publishing, LaTeX Engineering & Manim Video',
+    subtitle: 'Print-Ready Books, Randomized Exam Banks & 1080p Math Animations',
+    description:
+      'Turn syllabi and manuscripts into publication-grade textbooks, automated multi-variant exam papers with marking schemes, and programmatic mathematical explainer videos.',
+    deliverables: [
+      'Custom XeLaTeX Book & Workbook Typesetting (ISBN Press-Ready PDF)',
+      'Automated Multi-Variant Exam & Answer-Key Generation Systems',
+      '16:9 Classroom & 9:16 Vertical Manim STEM Animations',
+      'Calibrated TikZ Diagrams, Scientific Illustrations & Cover Art',
+    ],
+    idealFor: 'Publishers, schools, examination bodies, and STEM content studios.',
   },
 ];
 
 export const TRAINING_TRACKS: TrainingTrack[] = [
   {
-    id: 'educators',
-    title: 'AI & Digital Pedagogy for Educators',
-    audience: 'Teachers, Heads of Department & Academic Deans',
-    duration: '1–2 Day Intensive Workshop',
+    id: 'agentic-coding',
+    code: 'TRACK 01',
+    title: 'Agentic Coding & AI-Assisted Software Engineering',
+    subtitle: 'Plan-First Architecture, Context Engineering & Production Shipping',
+    audience: 'Software Developers, Technical Founders, CS Students & Engineering Teams',
+    format: 'Hands-On Intensive Cohort / Team Workshop',
+    overview:
+      'Go far beyond basic chat copy-pasting. Learn how Dosagel Systems architects, builds, verifies, and ships full-stack cloud and native Android applications using disciplined agentic coding workflows without sacrificing code quality or architectural control.',
+    modules: [
+      {
+        title: 'Spec-First & Plan-Driven Agentic Execution',
+        summary:
+          'Decomposing complex features into verifiable plans, managing context windows, and keeping human architectural authority.',
+      },
+      {
+        title: 'Workspace Rules, Skills & Tool Orchestration',
+        summary:
+          'Encoding project invariants (build pipelines, UI ergonomics, package stores, security rules) so coding agents follow team standards consistently.',
+      },
+      {
+        title: 'Multi-File Refactoring & Verification Loops',
+        summary:
+          'Combining strict TypeScript/Kotlin compilers, automated linters, and runtime testing to catch regressions before deployment.',
+      },
+      {
+        title: 'Shipping Real Web & Mobile Products',
+        summary:
+          'End-to-end capstone workflow covering database rules, offline sync, native Android release builds, and cloud deployment.',
+      },
+    ],
     outcomes: [
-      'Automate lesson planning, differentiated worksheets, and rubric creation',
-      'Use AI-assisted OCR & analytics to spot at-risk students early',
-      'Design interactive STEM assessments while safeguarding academic integrity',
+      'Ship production features 3–5× faster while maintaining clean, maintainable architecture',
+      'Establish reusable project rules and verification guardrails for your codebase',
+      'Debug complex native mobile and full-stack issues systematically with AI agents',
     ],
   },
   {
-    id: 'enterprise',
-    title: 'Applied AI Productivity for Organizations',
-    audience: 'Administrators, Church Secretariats & SME Teams',
-    duration: 'Half-Day Executive / Team Bootcamp',
+    id: 'ui-ux-craft',
+    code: 'TRACK 02',
+    title: 'UI/UX Considerations & Anti-Generic Interface Craft',
+    subtitle: 'Designing Credible, Ergonomic & Brand-Coherent Digital Products',
+    audience: 'Frontend Engineers, Product Designers, Indie Builders & AI App Creators',
+    format: 'Practical Design-Engineering Critique & Build Lab',
+    overview:
+      'AI tools make it easy to generate interfaces—and equally easy to ship apps that look amateur, neon-cluttered, and untrustworthy. This training teaches practical UI/UX engineering grounded in real user workflows, brand restraint, and mobile ergonomics.',
+    modules: [
+      {
+        title: 'Diagnosing & Fixing "AI-Template" Syndrome',
+        summary:
+          'Replacing gratuitous gradients, glowing orbs, and boilerplate card grids with intentional typography, proportion, and brand-anchored color systems.',
+      },
+      {
+        title: 'Information Architecture & Multi-Page Flow',
+        summary:
+          'Structuring navigation, progressive disclosure, and focused page views versus overwhelming endless scroll layouts.',
+      },
+      {
+        title: 'Mobile & Data-Entry Ergonomics',
+        summary:
+          'Handling on-screen keyboard resizing, compact sticky headers for data tables, thumb-zone touch targets, and clear offline/sync indicators.',
+      },
+      {
+        title: 'Accessible Contrast, Light/Dark Parity & Micro-Details',
+        summary:
+          'Crafting crisp borders, readable mathematical/markdown rendering, and theme parity that respects brand assets.',
+      },
+    ],
     outcomes: [
-      'Streamline meeting minutes, correspondence, and financial summaries',
-      'Build repeatable prompt workflows and structured document templates',
-      'Adopt local-first privacy practices when working with organizational data',
+      'Audit and redesign existing web or mobile UIs to executive production quality',
+      'Translate any client logo and domain into a restrained, high-trust design system',
+      'Eliminate frustrating mobile keyboard, form, and navigation usability bugs',
     ],
   },
   {
-    id: 'technical',
-    title: 'AI Engineering, LaTeX & STEM Automation',
-    audience: 'Developers, STEM Authors & Technical Creators',
-    duration: 'Project-Based Cohort / Mentorship',
+    id: 'image-prompting-quality',
+    code: 'TRACK 03',
+    title: 'Image Generation Prompting & Visual Quality Assurance',
+    subtitle: 'Art Direction, Consistency & Production Finishing for Apps, Books & Media',
+    audience: 'Designers, Content Creators, Publishers, Marketers & Product Teams',
+    format: 'Studio Workshop with Live Critique & Post-Processing',
+    overview:
+      'Raw generated images rarely meet publication or app-store standards out of the box. Learn structured visual prompting, style consistency across multi-volume projects, rigorous defect auditing, and asset finishing pipelines.',
+    modules: [
+      {
+        title: 'Structured Visual Prompt Architecture',
+        summary:
+          'Controlling subject framing, medium, surface palette, lighting direction, aspect ratio, and negative constraints with precision.',
+      },
+      {
+        title: 'Brand & Character Consistency Across Series',
+        summary:
+          'Maintaining cohesive illustration styles, cultural authenticity, and color harmony across textbook chapters, app worlds, and icon suites.',
+      },
+      {
+        title: 'Visual Quality Control & Artifact Remediation',
+        summary:
+          'Spotting anatomical/perspective flaws, muddy contrast, and warped lettering—and iterating or compositing to clean publication standards.',
+      },
+      {
+        title: 'Production Finishing & Asset Optimization',
+        summary:
+          'Clean background/alpha extraction, vector typography pairing (TikZ/SVG/LaTeX), DPI calibration for print, and WebP compression for web/mobile.',
+      },
+    ],
     outcomes: [
-      'Integrate schema-validated Multimodal AI APIs into web and mobile apps',
-      'Automate publication-grade LaTeX documents and multi-variant exams',
-      'Produce programmatic mathematical animations using Python & Manim',
+      'Produce cohesive, brand-ready app icons, book illustrations, and marketing visuals',
+      'Replace guesswork prompting with repeatable art-direction templates',
+      'Master post-processing workflows for transparent logos, print covers, and fast web assets',
+    ],
+  },
+  {
+    id: 'applied-ai-educators-teams',
+    code: 'TRACK 04',
+    title: 'Applied AI Workflows for Educators, Teams & STEM Creators',
+    subtitle: 'Operational Productivity, LaTeX Automation & Programmatic STEM Media',
+    audience: 'School Leaders, University Faculty, Church Administrators & STEM Authors',
+    format: 'On-Site Institutional Training or Virtual Bootcamp',
+    overview:
+      'Equip your faculty or administrative staff with reliable, privacy-conscious AI workflows—from automated assessment creation and scoresheet digitization to LaTeX publishing and Manim educational video production.',
+    modules: [
+      {
+        title: 'AI-Assisted Assessment, Rubrics & Differentiated Instruction',
+        summary:
+          'Drafting syllabus-aligned lesson modules, multi-level questions, and actionable student intervention plans.',
+      },
+      {
+        title: 'Administrative & Secretariat Automation',
+        summary:
+          'Streamlining meeting minutes, institutional reports, correspondence, and structured data extraction while protecting sensitive records.',
+      },
+      {
+        title: 'Automated LaTeX Typesetting & Exam Variants',
+        summary:
+          'Generating publication-quality STEM worksheets, books, and randomized exam papers with matched marking schemes.',
+      },
+      {
+        title: 'Programmatic STEM Explainer Videos (Manim)',
+        summary:
+          'Designing clear 16:9 classroom and 9:16 short-form mathematical animations synchronized with voice narration.',
+      },
+    ],
+    outcomes: [
+      'Cut weekly grading, reporting, and worksheet preparation hours significantly',
+      'Adopt clear organizational guidelines for accurate and ethical AI use',
+      'Build in-house capacity for digital textbooks and visual STEM media',
     ],
   },
 ];

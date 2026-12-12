@@ -4,27 +4,29 @@
 
 @layer base {
   html {
-    font-family: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+    letter-spacing: -0.025em;
   }
 }
 
-@layer utilities {
-  .aero-glass {
-    @apply bg-white/75 dark:bg-slate-900/65 backdrop-blur-xl border border-slate-200/80 dark:border-white/10 shadow-xl shadow-slate-900/5 dark:shadow-black/40;
+@layer components {
+  .surface-panel {
+    @apply bg-white dark:bg-dosagel-darkSurface border border-dosagel-line dark:border-dosagel-darkLine;
   }
 
-  .aero-card {
-    @apply bg-white/85 dark:bg-slate-900/70 backdrop-blur-lg border border-slate-200/90 dark:border-white/10 shadow-lg shadow-slate-900/5 dark:shadow-black/30 transition-all duration-300;
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-dosagel-pine px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-dosagel-pine-dark dark:bg-dosagel-gold dark:text-[#111714] dark:hover:bg-[#E0AA5C];
   }
 
-  .aero-card:hover {
-    @apply border-sky-400/60 dark:border-cyan-400/40 shadow-2xl shadow-sky-500/10 dark:shadow-cyan-500/10 -translate-y-1;
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg border border-dosagel-line dark:border-dosagel-darkLine bg-white dark:bg-dosagel-darkSurface px-5 py-2.5 text-sm font-semibold text-dosagel-ink dark:text-slate-100 transition-colors hover:border-dosagel-pine/50 dark:hover:border-dosagel-gold/50;
   }
 
-  .bg-grid-blueprint {
-    background-image:
-      linear-gradient(to right, rgba(56, 189, 248, 0.06) 1px, transparent 1px),
-      linear-gradient(to bottom, rgba(56, 189, 248, 0.06) 1px, transparent 1px);
-    background-size: 40px 40px;
+  .eyebrow {
+    @apply font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-dosagel-pine dark:text-dosagel-gold;
   }
 }

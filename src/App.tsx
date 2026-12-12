@@ -1,20 +1,19 @@
 import { useEffect, useState } from 'react';
-import { AboutFounderSection } from './components/AboutFounderSection';
-import { AiTrainingBanner } from './components/AiTrainingBanner';
-import { ArchitecturePhilosophy } from './components/ArchitecturePhilosophy';
-import { ContactSection } from './components/ContactSection';
 import { Footer } from './components/Footer';
-import { HeroSection } from './components/HeroSection';
 import { Navbar } from './components/Navbar';
-import { ProductModal } from './components/ProductModal';
-import { ProductShowroom } from './components/ProductShowroom';
-import { ServicesSection } from './components/ServicesSection';
-import { PRODUCTS } from './data/catalog';
-import type { InquiryPreset, ProductItem } from './types';
+import { AboutPage } from './pages/AboutPage';
+import { ContactPage } from './pages/ContactPage';
+import { HomePage } from './pages/HomePage';
+import { ProductDetailPage } from './pages/ProductDetailPage';
+import { ProductsPage } from './pages/ProductsPage';
+import { ServicesPage } from './pages/ServicesPage';
+import { TrainingPage } from './pages/TrainingPage';
+import { navigate, useRoute } from './router';
+import type { InquiryPreset } from './types';
 
 export function App() {
-  const [isDark, setIsDark] = useState(true);
-  const [selectedProduct, setSelectedProduct] = useState<ProductItem | null>(null);
+  const route = useRoute();
+  const [isDark, setIsDark] = useState(false);
   const [inquiryPreset, setInquiryPreset] = useState<InquiryPreset | null>(null);
 
   useEffect(() => {
@@ -26,93 +25,60 @@ export function App() {
     }
   }, [isDark]);
 
-  const jumpToContact = (preset: InquiryPreset) => {
+  const openContact = (preset: InquiryPreset) => {
     setInquiryPreset(preset);
-    const el = document.getElementById('contact');
-    el?.scrollIntoView({ behavior: 'smooth' });
-  };
-
-  const jumpToProducts = () => {
-    document.getElementById('products')?.scrollIntoView({ behavior: 'smooth' });
+    navigate('/contact');
   };
 
   return (
-    <div className="min-h-screen bg-slate-50 text-slate-900 dark:bg-obsidian-950 dark:text-slate-100 transition-colors duration-300">
+    <div className="min-h-screen flex flex-col bg-dosagel-paper text-dosagel-ink dark:bg-dosagel-darkBg dark:text-[#EDF0ED] transition-colors duration-200">
       <Navbar
+        route={route}
         isDark={isDark}
         onToggleTheme={() => setIsDark((prev) => !prev)}
-        onBookDemo={() =>
-          jumpToContact({
-            inquiryType: 'Custom Software Development',
-            targetName: 'Custom Mobile & Cloud SaaS Engineering',
-          })
-        }
       />
 
-      <main>
-        <HeroSection
-          featuredProducts={PRODUCTS}
-          onExploreProducts={jumpToProducts}
-          onRequestCustom={() =>
-            jumpToContact({
-              inquiryType: 'Custom Software Development',
-              targetName: 'Custom Mobile & Cloud SaaS Engineering',
-            })
-          }
-          onSelectProduct={(product) => setSelectedProduct(product)}
-        />
-
-        <ProductShowroom
-          onInspectProduct={(product) => setSelectedProduct(product)}
-          onInquireProduct={(productName) =>
-            jumpToContact({
-              inquiryType: 'Deploy Existing Product',
-              targetName: productName,
-            })
-          }
-        />
-
-        <ServicesSection
-          onSelectService={(serviceTitle) =>
-            jumpToContact({
-              inquiryType: serviceTitle.includes('AI')
-                ? 'AI Innovation & Training'
-                : serviceTitle.includes('STEM')
-                  ? 'STEM Publishing & Animation'
-                  : 'Custom Software Development',
-              targetName: serviceTitle,
-            })
-          }
-        />
-
-        <AiTrainingBanner
-          onBookTraining={(trackName) =>
-            jumpToContact({
-              inquiryType: 'AI Innovation & Training',
-              targetName: trackName,
-            })
-          }
-        />
-
-        <ArchitecturePhilosophy />
-
-        <AboutFounderSection />
-
-        <ContactSection preset={inquiryPreset} />
+      <main className="flex-1">
+        {route.page === 'home' && <HomePage />}
+        {route.page === 'products' && <ProductsPage />}
+        {route.page === 'product-detail' && (
+          <ProductDetailPage
+            productId={route.productId}
+            onRequestDemo={(productName) =>
+              openContact({
+                inquiryType: 'Deploy Existing Product',
+                targetName: productName,
+              })
+            }
+          />
+        )}
+        {route.page === 'services' && (
+          <ServicesPage
+            onScopeService={(serviceTitle) =>
+              openContact({
+                inquiryType: serviceTitle.includes('STEM')
+                  ? 'STEM Publishing & Media'
+                  : 'Custom Software Engineering',
+                targetName: serviceTitle,
+              })
+            }
+          />
+        )}
+        {route.page === 'training' && (
+          <TrainingPage
+            onBookTraining={(trackName) =>
+              openContact({
+                inquiryType: 'Dosagel Training & Enablement',
+                targetName: trackName,
+              })
+            }
+          />
+        )}
+        {route.page === 'about' && <AboutPage />}
+        {route.page === 'contact' && <ContactPage preset={inquiryPreset} />}
       </main>
 
-      <Footer />
-
-      <ProductModal
-        product={selectedProduct}
-        onClose={() => setSelectedProduct(null)}
-        onRequestDemo={(productName) =>
-          jumpToContact({
-            inquiryType: 'Deploy Existing Product',
-            targetName: productName,
-          })
-        }
-      />
+      <Footer isDark={isDark} />
     </div>
   );
 }
