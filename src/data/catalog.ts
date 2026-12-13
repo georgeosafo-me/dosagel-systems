@@ -345,8 +345,12 @@ export const PRODUCTS: ProductItem[] = [
         caption: 'Additional Mathematics • Volume 1 (SHS Year 1 & Year 2 Learner Book)',
       },
       {
-        src: '/assets/products/book-math-vol2-cover.webp',
-        caption: 'Automated Curriculum Architecture & Typeset Interior Spread (Vol. 1 Part 2 / Year 2)',
+        src: '/assets/products/book-math-latex-unit-opener.webp',
+        caption: 'LaTeX-Typeset Unit Opener — Sets and Real-Life Classification (Volume 1)',
+      },
+      {
+        src: '/assets/products/book-math-latex-examples.webp',
+        caption: 'LaTeX-Typeset Worked Examples & Practice Spread — Binary Operations (Volume 1)',
       },
       {
         src: '/assets/products/book-communication-cover.webp',

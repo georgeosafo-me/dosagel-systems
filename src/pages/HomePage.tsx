@@ -14,10 +14,10 @@ const SHOWCASE_SLIDES = [
   },
   {
     productId: 'dosagel-published-books',
-    label: 'Additional Mathematics (Vol. 1 & 2)',
-    meta: 'Automated Book Typesetting',
-    image: '/assets/products/book-math-vol1-cover.webp',
-    caption: 'Print & digital editions produced through High-Quality Automated Book Typesetting.',
+    label: 'Additional Mathematics (LaTeX)',
+    meta: 'High-Quality Automated Book Typesetting',
+    image: '/assets/products/book-math-latex-unit-opener.webp',
+    caption: 'Real LaTeX-typeset interior page from Volume 1 — Sets and Real-Life Classification.',
   },
   {
     productId: 'dosagel-published-books',
