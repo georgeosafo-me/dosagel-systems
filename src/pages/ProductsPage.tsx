@@ -160,7 +160,7 @@ export const ProductsPage: React.FC = () => {
                   onClick={() => navigate(`/products/${product.id}`)}
                   className="btn-primary py-2 px-4 text-xs"
                 >
-                  Open Case Study
+                  {product.ctaLabel ?? 'Open Case Study'}
                 </button>
 
                 <div className="flex items-center gap-3">

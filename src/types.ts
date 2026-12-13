@@ -11,7 +11,8 @@ export type ProductStatus =
   | 'Production'
   | 'Live Cloud'
   | 'Native Android'
-  | 'Enterprise Suite';
+  | 'Enterprise Suite'
+  | 'For Sale / Licensing';
 
 export interface ProductFeature {
   title: string;
@@ -42,6 +43,7 @@ export interface ProductItem {
   liveUrl?: string;
   privacyUrl?: string;
   featuredOnHome?: boolean;
+  ctaLabel?: string;
 }
 
 export interface ServiceItem {

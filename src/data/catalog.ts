@@ -330,54 +330,110 @@ export const PRODUCTS: ProductItem[] = [
     privacyUrl: 'https://georgeosafo-me.github.io/privacy-policy/hymnal.html',
   },
   {
-    id: 'kci-publishing-manim',
-    name: 'KCI Book Series & Manim Studio',
-    tagline: 'Publication-Grade LaTeX Textbooks, Multi-Variant Exam Banks & STEM Video Engine',
+    id: 'dosagel-published-books',
+    name: 'Published Books & Study Series',
+    tagline: 'Print & Digital Editions — Additional Mathematics (Vol. 1 & 2), Communication & KCI Series',
     category: 'STEM Publishing & Media',
-    platforms: ['Print & PDF', '1080p Video', 'XeLaTeX / Python'],
-    status: 'Production',
-    monogram: 'KC',
+    platforms: ['Print Books', 'Digital PDF', 'Bulk School Orders'],
+    status: 'For Sale / Licensing',
+    monogram: 'BK',
     monogramTone: 'bg-[#264032] text-[#E8C17A]',
+    ctaLabel: 'Order / Request Pricing',
     screenshots: [
       {
+        src: '/assets/products/book-math-vol1-cover.webp',
+        caption: 'Additional Mathematics • Volume 1 (SHS Year 1 & Year 2 Learner Book)',
+      },
+      {
+        src: '/assets/products/book-math-vol2-cover.webp',
+        caption: 'Automated Curriculum Architecture & Typeset Interior Spread (Vol. 1 Part 2 / Year 2)',
+      },
+      {
+        src: '/assets/products/book-communication-cover.webp',
+        caption: 'Effective Communication Skills — A Biblical Guide for the Home, the Church and Everyday Life',
+      },
+      {
         src: '/assets/products/kci-book-cover.webp',
-        caption: 'Programmatically Typeset Print-Ready Workbook Cover from the KCI Series',
+        caption: 'The KCI Series — Early Years & Primary Exercise Books',
       },
     ],
     summary:
-      'An automated publishing and educational animation studio producing print-ready textbooks (KCI Early Years–Primary Series & Senior High Mathematics), randomized 6-variant exam papers, and 1080p Manim math videos.',
+      'Original textbooks, workbooks, and practical guides available for individual purchase and institutional bulk orders—produced using High-Quality Automated Book Typesetting & Publishing for crisp typography, accurate equations, and press-ready consistency.',
     problemSolved:
-      'Conventional desktop publishing struggles with complex mathematical notation, calibrated handwriting staves, randomized exam versions, and synchronized STEM animation.',
+      'Students, schools, and readers need accurate, visually structured books without misaligned formulas, low-resolution diagrams, or inconsistent editions. Automated typesetting lets us publish and maintain comprehensive print and digital titles at professional standards.',
     keyFeatures: [
       {
-        title: 'Custom XeLaTeX Book Classes & Workbooks',
+        title: 'Additional Mathematics — Volumes 1 & 2',
         detail:
-          'Bespoke packages (dosagemath & KCI templates) spanning Literacy, Numeracy, Natural Science, Applied Engineering, Logic & Pre-Coding, and SHS Mathematics.',
+          'Comprehensive Senior High School learner texts covering Algebra, Geometry, Trigonometry, Calculus, and Statistics, paired with worked answer supplements.',
       },
       {
-        title: 'Multi-Variant Exam & Marking-Scheme Generator',
+        title: 'Effective Communication Skills',
         detail:
-          'Compiles 6 distinct randomized MCQ/structured variants (A4 2-up & A5 booklets) plus matched answer keys from a single source file.',
+          'Practical, accessible guide titled "A Biblical Guide for the Home, the Church and Everyday Life," formatted for both e-book reading and print distribution.',
       },
       {
-        title: '16:9 & 9:16 Programmatic Manim Animations',
+        title: 'The KCI Early-Years & Primary Series',
         detail:
-          'Python-driven mathematical explainer videos featuring dual-level engineering blueprint grids, Palatino/Mathpazo formulas, and zero-drift FFmpeg audio sync.',
+          'Structured workbooks and student guides across Literacy, Numeracy, Natural Science, Applied Engineering, and Logic & Pre-Coding.',
       },
       {
-        title: 'ISBN Print Production & Vector Diagrams',
+        title: 'Available for Print, Digital & Institutional Orders',
         detail:
-          'High-precision TikZ geometric illustrations, calibrated ruling lines, and 600 DPI press-ready output.',
+          'Order individual copies, school class sets, or licensed digital editions—and contact us for automated assessment/marking-scheme companions where needed.',
       },
     ],
     techHighlights: [
-      'XeLaTeX & TikZ',
-      'Custom .cls / .sty Systems',
-      'Python & Manim',
-      'FFmpeg Mastering',
-      'Node Automated Build Scripts',
+      'Automated Book Typesetting',
+      'XeLaTeX & TikZ Precision',
+      'Print-Ready PDF / eBook',
+      'School Bulk Licensing',
     ],
-    metrics: ['Multi-Subject Book Series', '6-Variant Exam Automation', '1080p Widescreen & Vertical Video'],
+    metrics: ['Volumes 1 & 2 Available', 'Print & Digital Editions', 'Bulk School Discounts'],
+  },
+  {
+    id: 'stem-animation-library',
+    name: 'Mathematics & STEM Animation Library',
+    tagline: '1080p Classroom & Short-Form Vertical Explainer Videos for Sale & Licensing',
+    category: 'STEM Publishing & Media',
+    platforms: ['16:9 Widescreen', '9:16 Vertical', 'School Licensing'],
+    status: 'For Sale / Licensing',
+    monogram: 'MV',
+    monogramTone: 'bg-[#1D3557] text-[#F4D35E]',
+    ctaLabel: 'License / Request Samples',
+    summary:
+      'A growing library of high-clarity mathematics and science animation videos produced programmatically with Python & Manim—available for purchase and licensing by students, tutors, schools, and educational channels.',
+    problemSolved:
+      'Abstract calculus, geometry, and physics concepts are difficult to grasp from static chalkboard sketches. Programmatic animation turns multi-step proofs and graphs into fluid, visually accurate lessons synced with clear narration.',
+    keyFeatures: [
+      {
+        title: '16:9 Classroom & YouTube Lesson Packs',
+        detail:
+          'Full HD (1920×1080) split-screen animations with clean graphs on one side and synchronized formula derivations on the other.',
+      },
+      {
+        title: '9:16 Vertical Concept Explainers',
+        detail:
+          'Mobile-first visual hooks and concise step-by-step math explainers tailored for student revision on phones, Reels, Shorts, and WhatsApp.',
+      },
+      {
+        title: 'Zero-Drift Typography & Blueprint Grids',
+        detail:
+          'Engineered with dual-level engineering grids, crisp Palatino/Mathpazo formulas, and tight audio-visual timeline synchronization.',
+      },
+      {
+        title: 'Licensing & Custom Topic Commissions',
+        detail:
+          'License ready-made topic packs for your school or learning platform, or commission custom animated lessons for specific syllabi.',
+      },
+    ],
+    techHighlights: [
+      'Python & Manim Engine',
+      '1080p Widescreen & Vertical',
+      'FFmpeg Audio-Video Sync',
+      'School & Creator Licensing',
+    ],
+    metrics: ['16:9 & 9:16 Formats', 'Ready-to-License Packs', 'Custom Topic Commissions'],
   },
   {
     id: 'provision-pos-hikanotes',
@@ -569,17 +625,17 @@ export const SERVICES: ServiceItem[] = [
   {
     id: 'stem-publishing-video',
     code: '05',
-    title: 'STEM Publishing, LaTeX Engineering & Manim Video',
-    subtitle: 'Print-Ready Books, Randomized Exam Banks & 1080p Math Animations',
+    title: 'High-Quality Automated Book Typesetting & Publishing',
+    subtitle: 'Automated Book Production, Custom Templates & STEM Animation',
     description:
-      'Turn syllabi and manuscripts into publication-grade textbooks, automated multi-variant exam papers with marking schemes, and programmatic mathematical explainer videos.',
+      'We help authors, publishers, churches, and institutions transform manuscripts and syllabi into press-ready books, journals, workbooks, and synchronized STEM animation videos—using automated typesetting pipelines instead of fragile manual layout tools.',
     deliverables: [
-      'Custom XeLaTeX Book & Workbook Typesetting (ISBN Press-Ready PDF)',
-      'Automated Multi-Variant Exam & Answer-Key Generation Systems',
-      '16:9 Classroom & 9:16 Vertical Manim STEM Animations',
-      'Calibrated TikZ Diagrams, Scientific Illustrations & Cover Art',
+      'High-Quality Automated Book Typesetting (Print PDF, eBook & Custom Classes)',
+      'Cover Design, Vector Diagrams (TikZ/SVG) & Complete ISBN Print Preparation',
+      'Automated Assessment & Multi-Variant Exam / Marking-Scheme Systems',
+      'Custom 16:9 Classroom & 9:16 Vertical Mathematics / STEM Animations',
     ],
-    idealFor: 'Publishers, schools, examination bodies, and STEM content studios.',
+    idealFor: 'Authors, publishers, universities, schools, ministries, and educational creators.',
   },
 ];
 
@@ -696,19 +752,93 @@ export const TRAINING_TRACKS: TrainingTrack[] = [
     ],
   },
   {
-    id: 'applied-ai-educators-teams',
+    id: 'automated-book-typesetting',
     code: 'TRACK 04',
-    title: 'Applied AI Workflows for Educators, Teams & STEM Creators',
-    subtitle: 'Operational Productivity, LaTeX Automation & Programmatic STEM Media',
-    audience: 'School Leaders, University Faculty, Church Administrators & STEM Authors',
-    format: 'On-Site Institutional Training or Virtual Bootcamp',
+    title: 'High-Quality Automated Book Typesetting & Publishing',
+    subtitle: 'Writing, Structuring & Publishing Full Books Using Automated Workflows',
+    audience: 'Authors, Publishers, Lecturers, Teachers, Churches & Technical Writers',
+    format: 'Hands-On Publishing Workshop / Guided Mentorship',
     overview:
-      'Equip your faculty or administrative staff with reliable, privacy-conscious AI workflows—from automated assessment creation and scoresheet digitization to LaTeX publishing and Manim educational video production.',
+      'Stop fighting broken page breaks and messy word-processor formatting. Learn how to write, design, illustrate, and publish professional textbooks, non-fiction books, academic manuscripts, and workbooks through repeatable, automated typesetting pipelines.',
     modules: [
       {
-        title: 'AI-Assisted Assessment, Rubrics & Differentiated Instruction',
+        title: 'Structured Manuscript Authoring & Typography',
         summary:
-          'Drafting syllabus-aligned lesson modules, multi-level questions, and actionable student intervention plans.',
+          'Separating content from layout using clean LaTeX/XeLaTeX document architectures for consistent chapters, margins, fonts, and indexes.',
+      },
+      {
+        title: 'Equations, Diagrams, Tables & Custom Covers',
+        summary:
+          'Rendering publication-grade math notation, crisp vector TikZ illustrations, styled callout boxes, and press-ready front/back covers.',
+      },
+      {
+        title: 'Automated Multi-Edition & Assessment Outputs',
+        summary:
+          'Compiling print books, digital eBooks, learner editions, answer supplements, and multi-variant tests cleanly from a single source.',
+      },
+      {
+        title: 'Print Readiness, Preflighting & Publishing QA',
+        summary:
+          'Checking bleeds, DPI, pagination, table of contents, ISBN metadata, and final PDF/print shop verification.',
+      },
+    ],
+    outcomes: [
+      'Produce a professionally typeset book, workbook, or manual ready for print and digital sale',
+      'Eliminate manual re-formatting when editing chapters, formulas, or new editions',
+      'Build reusable institutional templates for exams, lecture notes, and handbooks',
+    ],
+  },
+  {
+    id: 'stem-animation-manim',
+    code: 'TRACK 05',
+    title: 'Programmatic Mathematics & STEM Animation Making',
+    subtitle: 'Creating 1080p Educational Videos With Python, Manim & Audio Sync',
+    audience: 'Mathematics & Science Teachers, Content Creators, EdTech Teams & Students',
+    format: 'Project-Based Video Production Bootcamp',
+    overview:
+      'Master the art of explaining abstract mathematical and scientific ideas visually. Learn to script, style, render, and synchronize broadcast-quality 16:9 classroom lessons and 9:16 short-form explainers using Python and Manim.',
+    modules: [
+      {
+        title: 'Visual Storyboarding & Pedagogical Clarity',
+        summary:
+          'Breaking complex proofs and concepts into visual beats, progressive reveals, and safe-zone layouts for widescreen and vertical screens.',
+      },
+      {
+        title: 'Scripting Crisp Math & Engineering Visuals',
+        summary:
+          'Building animated graphs, geometric transformations, dual-level blueprint grids, and clean LaTeX/Mathpazo equations in Manim.',
+      },
+      {
+        title: 'Voice Narration & Zero-Drift Timeline Sync',
+        summary:
+          'Matching animation timings cleanly to voice-over scripts and assembling crisp final videos via FFmpeg.',
+      },
+      {
+        title: 'Packaging & Distributing Video Libraries',
+        summary:
+          'Exporting consistent branding, subtitle transitions, and high-bitrate deliverables ready for courses, YouTube, or licensing.',
+      },
+    ],
+    outcomes: [
+      'Create publishable 1080p math and science explainer videos from scratch',
+      'Build repeatable visual themes for your school, channel, or course platform',
+      'Update animated lessons quickly whenever a curriculum changes',
+    ],
+  },
+  {
+    id: 'applied-ai-educators-teams',
+    code: 'TRACK 06',
+    title: 'Applied AI Workflows for Educators & Institutions',
+    subtitle: 'Operational Productivity, Assessment Support & Responsible Adoption',
+    audience: 'School Leaders, University Faculty, Church Administrators & Operations Teams',
+    format: 'On-Site Institutional Training or Virtual Bootcamp',
+    overview:
+      'Equip your faculty or administrative staff with reliable, privacy-conscious AI workflows—from differentiated lesson preparation and scoresheet digitization to faster meeting minutes and reporting.',
+    modules: [
+      {
+        title: 'AI-Assisted Lesson Plans, Rubrics & Differentiated Work',
+        summary:
+          'Drafting syllabus-aligned lesson modules, practice banks, and actionable student intervention plans.',
       },
       {
         title: 'Administrative & Secretariat Automation',
@@ -716,20 +846,20 @@ export const TRAINING_TRACKS: TrainingTrack[] = [
           'Streamlining meeting minutes, institutional reports, correspondence, and structured data extraction while protecting sensitive records.',
       },
       {
-        title: 'Automated LaTeX Typesetting & Exam Variants',
+        title: 'Responsible AI Governance & Verification',
         summary:
-          'Generating publication-quality STEM worksheets, books, and randomized exam papers with matched marking schemes.',
+          'Fact-checking AI outputs, designing clear institutional policies, and maintaining academic integrity.',
       },
       {
-        title: 'Programmatic STEM Explainer Videos (Manim)',
+        title: 'Integrating Digital Tools Into Daily Workflows',
         summary:
-          'Designing clear 16:9 classroom and 9:16 short-form mathematical animations synchronized with voice narration.',
+          'Combining OCR capture, cloud storage, and repeatable prompt templates across departments.',
       },
     ],
     outcomes: [
-      'Cut weekly grading, reporting, and worksheet preparation hours significantly',
+      'Cut weekly grading, reporting, and preparation hours significantly',
       'Adopt clear organizational guidelines for accurate and ethical AI use',
-      'Build in-house capacity for digital textbooks and visual STEM media',
+      'Empower staff to deploy practical AI across daily institutional work',
     ],
   },
 ];

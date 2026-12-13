@@ -85,7 +85,7 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({
               onClick={() => onRequestDemo(product.name)}
               className="btn-primary"
             >
-              Request Demo / Deploy
+              {product.ctaLabel ?? 'Request Demo / Deploy'}
             </button>
           </div>
         </div>
@@ -218,16 +218,22 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({
           )}
 
           <div className="rounded-2xl bg-dosagel-pine text-white p-6">
-            <h3 className="text-base font-bold">Deploy {product.name}</h3>
+            <h3 className="text-base font-bold">
+              {product.status === 'For Sale / Licensing'
+                ? `Order or License ${product.name}`
+                : `Deploy ${product.name}`}
+            </h3>
             <p className="mt-2 text-xs leading-relaxed text-white/80">
-              Need custom configuration, data migration, or staff onboarding for your organization?
+              {product.status === 'For Sale / Licensing'
+                ? 'Request individual pricing, school bulk quotes, sample previews, or institutional licensing.'
+                : 'Need custom configuration, data migration, or staff onboarding for your organization?'}
             </p>
             <button
               type="button"
               onClick={() => onRequestDemo(product.name)}
               className="mt-4 w-full rounded-lg bg-dosagel-gold px-4 py-2.5 text-xs font-bold text-[#111714] hover:bg-[#E0AA5C] transition-colors"
             >
-              Request Deployment Scope
+              {product.ctaLabel ?? 'Request Deployment Scope'}
             </button>
           </div>
         </aside>

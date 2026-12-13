@@ -13,18 +13,25 @@ const SHOWCASE_SLIDES = [
     caption: 'Multi-tenant administration, pastoral care, treasury, and live projection.',
   },
   {
+    productId: 'dosagel-published-books',
+    label: 'Additional Mathematics (Vol. 1 & 2)',
+    meta: 'Automated Book Typesetting',
+    image: '/assets/products/book-math-vol1-cover.webp',
+    caption: 'Print & digital editions produced through High-Quality Automated Book Typesetting.',
+  },
+  {
+    productId: 'dosagel-published-books',
+    label: 'Effective Communication Skills',
+    meta: 'Print & eBook Publication',
+    image: '/assets/products/book-communication-cover.webp',
+    caption: 'A Biblical Guide for the Home, the Church and Everyday Life — available for purchase.',
+  },
+  {
     productId: 'prokey-keyboard',
     label: 'ProKey Smart Keyboard',
     meta: 'Native Android Kotlin / Compose IME',
     image: '/assets/products/prokey-math.webp',
     caption: 'System-wide Android keyboard with live calculator and KaTeX equation solver.',
-  },
-  {
-    productId: 'kci-publishing-manim',
-    label: 'KCI Book Series & Manim',
-    meta: 'XeLaTeX Publishing & 1080p Video',
-    image: '/assets/products/kci-book-cover.webp',
-    caption: 'Programmatically typeset textbooks, exam variants, and STEM animations.',
   },
 ];
 
@@ -84,10 +91,10 @@ export const HomePage: React.FC = () => {
               <div className="grid grid-cols-3 gap-6 pt-6 border-t border-dosagel-line dark:border-dosagel-darkLine">
                 <div>
                   <div className="text-2xl font-display font-extrabold text-dosagel-ink dark:text-white">
-                    10
+                    {PRODUCTS.length}
                   </div>
                   <div className="text-xs text-dosagel-muted dark:text-slate-400 mt-0.5">
-                    Shipped Platforms &amp; Suites
+                    Apps, Books &amp; Media Packs
                   </div>
                 </div>
                 <div>
@@ -100,7 +107,7 @@ export const HomePage: React.FC = () => {
                 </div>
                 <div>
                   <div className="text-2xl font-display font-extrabold text-dosagel-ink dark:text-white">
-                    4 Tracks
+                    {TRAINING_TRACKS.length} Tracks
                   </div>
                   <div className="text-xs text-dosagel-muted dark:text-slate-400 mt-0.5">
                     Practitioner Bootcamps
@@ -116,7 +123,7 @@ export const HomePage: React.FC = () => {
                   <div className="flex items-center gap-1.5">
                     {SHOWCASE_SLIDES.map((slide, idx) => (
                       <button
-                        key={slide.productId}
+                        key={`${slide.productId}-${idx}`}
                         type="button"
                         onClick={() => setActiveSlide(idx)}
                         className={`rounded-md px-2.5 py-1 text-xs font-medium transition-colors ${
@@ -125,7 +132,7 @@ export const HomePage: React.FC = () => {
                             : 'text-dosagel-muted dark:text-slate-400 hover:text-dosagel-ink dark:hover:text-white'
                         }`}
                       >
-                        {slide.label.split(' ')[0]}
+                        {idx === 0 ? 'Church' : idx === 1 ? 'Maths Books' : idx === 2 ? 'Comm. Book' : 'ProKey'}
                       </button>
                     ))}
                   </div>
@@ -269,12 +276,12 @@ export const HomePage: React.FC = () => {
               <div>
                 <div className="eyebrow">02 / Dosagel Trainings</div>
                 <h3 className="mt-2 text-xl font-bold text-dosagel-ink dark:text-white">
-                  Agentic Coding, UI/UX &amp; Visual Prompting
+                  Agentic Coding, Publishing &amp; Design Craft
                 </h3>
                 <p className="mt-2.5 text-sm leading-relaxed text-dosagel-muted dark:text-slate-300">
-                  Hands-on technical enablement covering {TRAINING_TRACKS.length} core tracks:
-                  plan-first agentic software development, ergonomic anti-generic UI/UX, and visual
-                  generation quality control.
+                  Hands-on technical enablement covering {TRAINING_TRACKS.length} tracks: agentic
+                  coding, UI/UX considerations, visual prompting, automated book typesetting, and
+                  programmatic STEM animation making.
                 </p>
               </div>
               <div className="mt-6 pt-4 border-t border-dosagel-line dark:border-dosagel-darkLine">
